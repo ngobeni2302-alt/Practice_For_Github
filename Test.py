@@ -1,82 +1,82 @@
 
-# #Question 1
-# def get_date_of_birth(id_number:str): 
-#     """
-#     STEP 2: Extract the date of birth from the ID number and return it as a string
+#Question 1
+def get_date_of_birth(id_number:str): 
+    """
+    STEP 2: Extract the date of birth from the ID number and return it as a string
 
-#     return format: DD/MM/YY: 
-#     """
-#     day = id_number[4:6]
-#     month = id_number[2:4]
-#     year = id_number[0:2]
-#     sep = "/"
+    return format: DD/MM/YY: 
+    """
+    day = id_number[4:6]
+    month = id_number[2:4]
+    year = id_number[0:2]
+    sep = "/"
 
-#     date_of_birth = day + sep + month + sep + year 
-#     return date_of_birth
-# print(get_date_of_birth("0502236357088"))
+    date_of_birth = day + sep + month + sep + year 
+    return date_of_birth
+print(get_date_of_birth("0502236357088"))
 
 
-# #Question 2    
-# def get_gender(id_number):
-#     """
-#     STEP 3: Extract the gender from the ID number using the formula below and return
-#     it as a string
+#Question 2    
+def get_gender(id_number):
+    """
+    STEP 3: Extract the gender from the ID number using the formula below and return
+    it as a string
 
-#     Formula: 1 if the ID number's 7th to 10th digit is less than 5000, the person is
-#     female and if it is greater than 4999, the person is male. 0502236357088
-#     """
-#     if id_number[6:10] <= "4999":
-#         print("Female")
-#     else:
-#         print("Male")
+    Formula: 1 if the ID number's 7th to 10th digit is less than 5000, the person is
+    female and if it is greater than 4999, the person is male. 0502236357088
+    """
+    if id_number[6:10] <= "4999":
+        print("Female")
+    else:
+        print("Male")
     
-#     return id_number[6:10]
-# print(get_gender("0502236357088"))
+    return id_number[6:10]
+print(get_gender("0502236357088"))
 
     
-# #Question 3
-# def get_citizenship(id_number):
-#     """
-#     STEP 4: Extract the citizenship from the ID number using the formula below and 
-#     return it as a string
+#Question 3
+def get_citizenship(id_number):
+    """
+    STEP 4: Extract the citizenship from the ID number using the formula below and 
+    return it as a string
 
-#     Formula: 1 if the ID number's 11th to 12th digit is less than 01, the person is
-#     a South African citizen and if it is greater than 01, the person is a non-South 
-#     African citizen.
-#     """
-#     if id_number[10:12] < "01":
-#         print("South African Citizen")
+    Formula: 1 if the ID number's 11th to 12th digit is less than 01, the person is
+    a South African citizen and if it is greater than 01, the person is a non-South 
+    African citizen.
+    """
+    if id_number[10:12] < "01":
+        print("South African Citizen")
 
-#     elif id_number[10:12] > "01":
-#         print("non-South African Citizen")
-#     else:
-#         raise ValueError
-#     return id_number[10:12]
-# print(get_citizenship("0502236357088"))
+    elif id_number[10:12] > "01":
+        print("non-South African Citizen")
+    else:
+        raise ValueError
+    return id_number[10:12]
+print(get_citizenship("0502236357088"))
 
 
-# #Question 4
+#Question 4
 
-# """
-# Fizzbuzz is a programme that prints the numbers from 1 to n, 
-# but for multiples of 3, it prints "Fizz" instead of the number, 
-# and for multiples of 5, it prints "Buzz" instead of the number. 
-# For numbers that are multiples of both 3 and 5, it prints "FizzBuzz.
+"""
+Fizzbuzz is a programme that prints the numbers from 1 to n, 
+but for multiples of 3, it prints "Fizz" instead of the number, 
+and for multiples of 5, it prints "Buzz" instead of the number. 
+For numbers that are multiples of both 3 and 5, it prints "FizzBuzz.
 
-# TODO: define a function called fizzbuzz and implement the fucntionality above.
-# """
-# def fizzbuzz(n):
-#     if n % 3 == 0:
-#         print("Fizz")
-#     if n % 5 == 0:
-#         print("Buzz")
-#     if n % 3 == 0 and n % 5 == 0:
-#         print("FizzBuzz")
-#     else:
-#         print("Multiples Of None")
+TODO: define a function called fizzbuzz and implement the fucntionality above.
+"""
+def fizzbuzz(n):
+    if n % 3 == 0:
+        print("Fizz")
+    if n % 5 == 0:
+        print("Buzz")
+    if n % 3 == 0 and n % 5 == 0:
+        print("FizzBuzz")
+    else:
+        print("Multiples Of None")
     
-#     return n
-# print(fizzbuzz(2))
+    return n
+print(fizzbuzz(2))
 
             
 
